@@ -29,7 +29,7 @@ jobs:
           unzip -o dedylka-client-fixed.zip.zip -d project
 
       - name: Build mod
-        working-directory: project
+        working-directory: project/dedylka-client-fixed.zip
         run: gradle build
 
       - name: Upload JAR
