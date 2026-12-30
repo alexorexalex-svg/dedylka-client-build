@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "aegis_visual",
+  "version": "${version}",
+  "name": "Dedylka Client",
+  "description": "A dark themed visual HUD and menu for Minecraft.",
+  "authors": ["Dedylka"],
+  "environment": "client",
+  "mixins": ["dedylka-client.mixins.json"],
+  "entrypoints": {
+    "client": ["com.aegis.visual.DedylkaVisualClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "com.dedylka.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DebugRendererMixin",
+    "HeldItemRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
